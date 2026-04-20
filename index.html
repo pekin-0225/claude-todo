@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TODO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>TODO</h1>
+      <p class="date" id="today"></p>
+    </header>
+
+    <form class="input-area" id="todoForm">
+      <input
+        type="text"
+        id="todoInput"
+        placeholder="새 할 일 추가..."
+        autocomplete="off"
+        maxlength="200"
+      />
+      <button type="submit" id="addBtn" aria-label="추가">+</button>
+    </form>
+
+    <nav class="filters">
+      <button class="filter-btn active" data-filter="all">전체</button>
+      <button class="filter-btn" data-filter="active">진행 중</button>
+      <button class="filter-btn" data-filter="completed">완료</button>
+    </nav>
+
+    <ul class="todo-list" id="todoList"></ul>
+
+    <footer class="footer" id="footer">
+      <span id="remaining"></span>
+      <button class="clear-btn" id="clearBtn">완료 항목 삭제</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
